@@ -1,0 +1,75 @@
+.page {
+  padding: 20px 0;
+}
+
+.page h1 {
+  margin-bottom: 10px;
+}
+
+.note {
+  margin-bottom: 25px;
+  color: #4b5563;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.cardImage {
+  object-fit: cover;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.card p {
+  margin-bottom: 12px;
+  color: #4b5563;
+}
+
+.links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.links a {
+  color: #2563eb;
+  font-weight: bold;
+}
+.card a {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  margin-top: auto;
+}
+
+.card a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}

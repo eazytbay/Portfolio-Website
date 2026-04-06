@@ -1,40 +1,177 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+
+````markdown
+# Next.js Portfolio Website
+
+A modern and responsive portfolio website built with **Next.js** to showcase skills, projects, and contact information. This project demonstrates the use of **file-based routing**, **reusable components**, **CSS Modules for styling**, **optimized images**, and **server-side rendering**.
+
+## Overview
+
+This portfolio website was created as a checkpoint project to demonstrate core Next.js concepts in a practical way. It includes multiple pages such as Home, About, Projects, and Contact, with a clean structure and reusable layout components.
+
+The application is designed to be simple, responsive, and easy to extend for personal branding and future portfolio updates.
+
+## Features
+
+- Multi-page portfolio website
+- Built with Next.js Pages Router
+- File-based routing
+- Reusable components
+- Responsive layout
+- CSS Modules for scoped styling
+- Image optimization with `next/image`
+- Server-side rendering using `getServerSideProps`
+- Clean and beginner-friendly project structure
+
+## Pages
+
+- **Home** – Introduction and hero section
+- **About** – Personal background, skills, and goals
+- **Projects** – Showcase of selected projects
+- **Contact** – Contact details and ways to connect
+
+## Tech Stack
+
+- **Next.js**
+- **React**
+- **CSS Modules**
+- **JavaScript**
+- **HTML5**
+- **Vercel** or other hosting platform for deployment
+
+## Project Structure
+
+```bash
+portfolio-website/
+│
+├── components/
+│   ├── Footer.js
+│   ├── Layout.js
+│   └── Navbar.js
+│
+├── pages/
+│   ├── _app.js
+│   ├── about.js
+│   ├── contact.js
+│   ├── index.js
+│   └── projects.js
+│
+├── public/
+│   ├── profile.jpg
+│   ├── project1.png
+│   ├── project2.png
+│   └── project3.png
+│
+├── styles/
+│   ├── globals.css
+│   ├── Home.module.css
+│   ├── Layout.module.css
+│   ├── Navbar.module.css
+│   ├── Page.module.css
+│   └── Projects.module.css
+│
+├── package.json
+└── README.md
+````
 
 ## Getting Started
 
-First, run the development server:
+Follow these steps to run the project locally on your machine.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/portfolio-website.git
+```
+
+### 2. Navigate into the project folder
+
+```bash
+cd portfolio-website
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in your browser
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+Visit:
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+```bash
+http://localhost:3000
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+In the project directory, you can run:
 
-## Learn More
+### `npm run dev`
 
-To learn more about Next.js, take a look at the following resources:
+Runs the app in development mode.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+### `npm run build`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Builds the app for production.
 
-## Deploy on Vercel
+### `npm run start`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Starts the production server after building the app.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+### `npm run lint`
+
+Runs ESLint to check for code quality issues.
+
+## Server-Side Rendering
+
+The **Projects** page uses `getServerSideProps()` to demonstrate server-side rendering in Next.js. This means the page data is generated on the server before being sent to the browser.
+
+## Styling
+
+This project uses **CSS Modules**, which helps keep styles scoped to individual components and prevents style conflicts across the application.
+
+## Images
+
+Images are stored inside the `public` folder and displayed using Next.js's optimized `Image` component.
+
+## Deployment
+
+This project can be deployed easily on platforms that support Next.js, such as:
+
+* **Vercel**
+* **Netlify** (with proper Next.js support)
+* Other Node.js-compatible hosting platforms
+
+For the best experience with Next.js projects, **Vercel** is recommended.
+
+## Future Improvements
+
+* Add real live project links
+* Add GitHub repository links for each project
+* Add animations and transitions
+* Add a downloadable resume
+* Add a contact form with email functionality
+* Add dark mode support
+* Improve SEO with metadata
+
+## Author
+
+**Ezekiel Folarin**
+
+* GitHub: [your-github-link](https://github.com/eazytbay/Portfolio-Website)
+* Email: (mailto:folaeazy@gmail.com)
+
+## License
+
+This project is open-source and available for learning and personal portfolio use.
+
+
+
+
